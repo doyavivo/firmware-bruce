@@ -274,9 +274,9 @@ void boot_screen() {
     tft.setTextColor(bruceConfig.priColor, bruceConfig.bgColor);
     tft.setTextSize(3);
     tft.drawPixel(0, 0, bruceConfig.bgColor);
-    tft.drawCentreString("Doya Vivo", tftWidth / 2, 10, 1);
+    tft.drawCentreString("ALOKOJATI", tftWidth / 2, 10, 1);
     tft.setTextSize(2);
-    tft.drawCentreString("Waveshare C5", tftWidth / 2, 45, 1);
+    tft.drawCentreString("CYD 2.8", tftWidth / 2, 45, 1);
     tft.drawCentreString("Ver 1.17.0", tftWidth / 2, 65, 1);
 
     tft.setTextSize(FM);
