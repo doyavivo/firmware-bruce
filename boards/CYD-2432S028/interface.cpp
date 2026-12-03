@@ -77,8 +77,8 @@ void _setup_gpio() {
     bruceConfigPins.badusb_bus = {(gpio_num_t)22, (gpio_num_t)27}; // rx, tx (CH9329)
     bruceConfigPins.irTx = 22;
     bruceConfigPins.irRx = 27;
-    bruceConfigPins.rfTx = 27;
-    bruceConfigPins.rfRx = 22;
+    bruceConfigPins.rfTx = 22;
+    bruceConfigPins.rfRx = 27;
     bruceConfigPins.SDCARD_bus = {
         (gpio_num_t)18, (gpio_num_t)19, (gpio_num_t)23, (gpio_num_t)5
     }; // sck,miso,mosi,cs
