@@ -102,7 +102,7 @@ void _setup_gpio() {
     // CYD_base variant (CYD-2432Sxxx)
     bruceConfigPins.rotation = 3;
     bruceConfigPins.uart_bus = {(gpio_num_t)1, (gpio_num_t)3}; // rx, tx
-    bruceConfigPins.gps_bus = {(gpio_num_t)27, (gpio_num_t)22};  // rx, tx
+    bruceConfigPins.gps_bus = {(gpio_num_t)1, (gpio_num_t)3};  // rx, tx
     bruceConfigPins.CC1101_bus = {
         (gpio_num_t)18, (gpio_num_t)19, (gpio_num_t)23, (gpio_num_t)27, (gpio_num_t)22,  (gpio_num_t)35
     }; // sck,miso,mosi,cs,gdo0,gdo2
